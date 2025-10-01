@@ -1,0 +1,14 @@
+1. Static visualizations are easier to create and quicker to render 
+compared to interactive visualizations. However, static visualizations 
+also lack user interaction. Interactive visualizations allow users to explore
+data, filter, zoom, and interact. 
+
+2. One of the advantages of using dashboards is that it uses real-time data
+exploration and updates. It promotes user interaction with data that enables
+custom insights. Dashboards also provide efficient presentations of key metrics
+in a professional setting.
+
+3. Plotly improves data communication in professional settings by allowing for
+a wide range of customization options for visual aesthetics and user interaction.
+Dash improves data communication in professional settings by allowing the user to 
+create dashboards that update in real-time based on the user's input.
